@@ -36,14 +36,14 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: "chabakia",
-    title: "شباكية فاسلية بلدية",
+    title: "شباكية بلدية",
     subtitle: "Chabakia",
     description:
       "شباكية مجعبة وشاربة العسل واللوز، مقرمشة ومحضرة بضمير. للحلا والقهوة، رمضان، والمناسبات الحلوة.",
     notice: "قبل 24-48 ساعة",
     category: "traditional",
     image: "/dishes/chabakia.jpg",
-    imageAlt: "شباكية فاسلية بلدية من رشيدة كويزين",
+    imageAlt: "شباكية بلدية من رشيدة كويزين",
   },
   {
     id: "msemen-beghrir",

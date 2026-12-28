@@ -11,7 +11,7 @@ const PHOTOS = [
   },
   {
     src: "/dishes/chabakia.jpg",
-    alt: "شباكية فاسلية بلدية",
+    alt: "شباكية بلدية",
   },
   {
     src: "/dishes/Msemen.jpg",
