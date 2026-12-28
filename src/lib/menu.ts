@@ -64,8 +64,7 @@ export const MENU_ITEMS: MenuItem[] = [
       "تشكيلة مملحات وبيتزا بريستيج للبوفيهات، أعياد الميلاد، والاجتماعات. تقديم أنيق وكميات حسب الطلب.",
     notice: "قبل 24 ساعة",
     category: "savory",
-    image:
-      "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80",
+    image: "/dishes/Pizza.jpeg",
     imageAlt: "بيتزا ومملحات للبوفيه",
   },
 ];

@@ -14,12 +14,9 @@ type WhatsAppButtonProps = {
 };
 
 const variants = {
-  primary:
-    "bg-terracotta text-white hover:bg-[#9a3412] shadow-md shadow-terracotta/20",
-  whatsapp:
-    "bg-whatsapp text-white hover:bg-[#1ebe57] shadow-md shadow-emerald-500/20",
-  ghost:
-    "border border-terracotta/30 bg-white/70 text-terracotta hover:bg-cream",
+  primary: "bg-gold text-black hover:bg-amber-300",
+  whatsapp: "bg-gold text-black hover:bg-amber-300",
+  ghost: "border border-gold text-gold hover:bg-cream",
 };
 
 export function WhatsAppButton({

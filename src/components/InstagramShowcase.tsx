@@ -18,7 +18,7 @@ const PHOTOS = [
     alt: "مسمن الدار مع العسل",
   },
   {
-    src: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    src: "/dishes/Pizza.jpeg",
     alt: "بيتزا ومملحات للبوفيه",
   },
   {
@@ -26,8 +26,8 @@ const PHOTOS = [
     alt: "بوفيه ضيافة أنيق",
   },
   {
-    src: "/dishes/Pastilla.jpeg",
-    alt: "تقديم راقي للمناسبات",
+    src: "/dishes/instagram.jpeg",
+    alt: "شهيوات الفرن",
   },
 ];
 
@@ -54,19 +54,19 @@ export function InstagramShowcase() {
     <section className="py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <p className="text-center text-sm font-semibold text-saffron">شوفو الخدمة</p>
-        <h2 className="mt-2 text-center font-display text-3xl font-bold text-stone-900 sm:text-4xl">
+        <h2 className="mt-2 text-center font-display text-3xl font-bold text-stone-100 sm:text-4xl">
           من إنستغرام ومن قلوب الزبناء
         </h2>
         <SectionDivider />
 
-        <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3">
+        <div className="mt-8 grid grid-cols-3 gap-1">
           {PHOTOS.map((photo) => (
             <a
               key={photo.src}
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative h-40 overflow-hidden rounded-2xl sm:h-52"
+              className="group relative aspect-square overflow-hidden"
             >
               <FoodImage
                 src={photo.src}
@@ -84,7 +84,7 @@ export function InstagramShowcase() {
             href={INSTAGRAM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-5 py-2.5 text-sm font-semibold text-stone-800 hover:border-terracotta/40 hover:text-terracotta"
+            className="inline-flex items-center gap-2 rounded-full border border-stone-700 bg-cream px-5 py-2.5 text-sm font-semibold text-stone-100 hover:border-terracotta/40 hover:text-terracotta"
           >
             <InstagramIcon className="size-4" />
             تابعونا <span dir="ltr">{INSTAGRAM_HANDLE}</span>
@@ -95,10 +95,10 @@ export function InstagramShowcase() {
           {REVIEWS.map((review) => (
             <figure
               key={review.name}
-              className="rounded-3xl border border-stone-200/80 bg-white p-6 shadow-sm"
+              className="rounded-xl border border-stone-700/80 bg-cream p-6 shadow-sm"
             >
               <Quote className="size-6 text-gold" aria-hidden />
-              <blockquote className="mt-3 leading-7 text-stone-700">“{review.quote}”</blockquote>
+              <blockquote className="mt-3 leading-7 text-stone-300">“{review.quote}”</blockquote>
               <figcaption className="mt-4 text-sm font-semibold text-terracotta">{review.name}</figcaption>
             </figure>
           ))}

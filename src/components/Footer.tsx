@@ -10,8 +10,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export function Footer() {
   return (
-    <footer id="contact" className="border-t border-stone-200 bg-stone-900 text-stone-100">
-      <div className="zellige-line opacity-40" />
+    <footer id="contact" className="border-t border-stone-700 bg-stone-900 text-stone-100">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         <div>
           <div className="mb-4 flex items-center gap-3">
