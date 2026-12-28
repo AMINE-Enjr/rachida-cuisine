@@ -10,7 +10,7 @@ const FILTERS: { id: "all" | MenuCategory; label: string; photo: string }[] = [
   { id: "all", label: "الكل", photo: "main.jpeg" },
   { id: "occasions", label: "المناسبات", photo: "Pastilla.jpeg" },
   { id: "traditional", label: "بلدي وحلويات", photo: "chabakia.jpg" },
-  { id: "savory", label: "مملحات", photo: "Pizza.jpeg" },
+  { id: "savory", label: "مملحات", photo: "pizza-margherita.jpg" },
 ];
 
 export function MenuSection() {

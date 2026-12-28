@@ -22,7 +22,9 @@ export function Hero() {
   return (
     <section id="home" className="cover">
       <div className="cover-photo">
-        <FoodImage key={photo} src={`/dishes/${photo}`} alt={caption} sizes="(min-width: 768px) 60vw, 100vw" priority />
+        <FoodImage key={photo} src={`/dishes/${photo}`} alt={caption} sizes={'(min-width: 768px) 60vw, 100vw'}
+          className={photo === 'instagram.jpeg' ? 'object-cover object-[50%_69%] scale-125' : 'object-cover'}
+          priority />
         <div className="slide-controls" dir="ltr">
           <button onClick={() => step(-1)} aria-label="الصورة السابقة"><ChevronLeft /></button>
           <button onClick={() => step(1)} aria-label="الصورة التالية"><ChevronRight /></button>

@@ -122,3 +122,4 @@ button { cursor: pointer; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+.cover-photo { overflow: hidden; }

@@ -18,7 +18,7 @@ const PHOTOS = [
     alt: "مسمن الدار مع العسل",
   },
   {
-    src: "/dishes/Pizza.jpeg",
+    src: "/dishes/pizza-margherita.jpg",
     alt: "بيتزا ومملحات للبوفيه",
   },
   {
@@ -72,7 +72,9 @@ export function InstagramShowcase() {
                 src={photo.src}
                 alt={photo.alt}
                 sizes="(min-width: 768px) 33vw, 50vw"
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                className={photo.src === '/dishes/instagram.jpeg'
+                  ? 'object-cover object-[50%_83%] scale-130 transition-transform duration-500 group-hover:scale-135'
+                  : 'object-cover transition-transform duration-500 group-hover:scale-105'}
               />
               <span className="pointer-events-none absolute inset-0 bg-stone-900/0 transition-colors group-hover:bg-stone-900/25" />
             </a>

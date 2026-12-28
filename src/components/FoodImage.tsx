@@ -18,6 +18,7 @@ export function FoodImage({
   return (
     <Image
       src={src}
+      unoptimized={src === "/dishes/pizza-margherita.jpg"}
       alt={alt}
       fill
       sizes={sizes}
