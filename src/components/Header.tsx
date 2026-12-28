@@ -31,7 +31,7 @@ export function Header() {
             <p className="truncate font-display text-base font-bold text-terracotta sm:text-xl">
               Rachida Cuisine
             </p>
-            <p className="text-xs text-stone-300">@rachida___cuisine</p>
+            <p dir="ltr" className="text-right text-xs text-stone-300">@rachida___cuisine</p>
           </span>
         </a>
 
